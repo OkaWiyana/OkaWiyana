@@ -21,7 +21,7 @@ Outside the code editor, I spend my time with photography, exploring graphic des
 ### Tech & Tools
 
 **Frontend & Engineering**  
-<img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,bootstrap&theme=dark" alt="Frontend" />
+<img src="https://skillicons.dev/icons?i=react,ts,js,vue,html,css,tailwind,bootstrap&theme=dark" alt="Frontend" />
 
 <br/>
 
