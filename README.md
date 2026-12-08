@@ -1,7 +1,7 @@
 # I Gusti Lanang Oka Wiyana
 
 **Software Engineer & UI/UX Designer** based in Bali, Indonesia.  
-Bridging engineering rigor with thoughtful interface design.
+Designing interfaces that are both beautiful and reliable.
 
 ---
 
