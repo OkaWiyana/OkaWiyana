@@ -14,7 +14,7 @@ Outside the code editor, I spend my time with photography, exploring graphic des
 * **Location:** Bali, Indonesia
 * **Focus:** Frontend Engineering, UI/UX Design, Web Applications
 * **Education:** Software Engineering (D4), Politeknik Negeri Bali (Graduated)
-* **Interests:** Visual Systems, Photography, Typography, Fitness
+* **Interests:** Visual Systems, Photography, Typography, Fitness, Web Programing
 
 ---
 
